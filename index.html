@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hero Landing Page - Captación de Leads</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Gugi&family=Poppins:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- BARRA DE ANUNCIO SUPERIOR -->
+    <div class="top-bar">
+        <div class="marquee-track">
+            <span><span class="pulse-dot" aria-hidden="true"></span> SESIÓN EN DIRECTO &middot; 100% GRATIS &middot; PLAZAS LIMITADAS</span>
+            <span><span class="pulse-dot" aria-hidden="true"></span> SESIÓN EN DIRECTO &middot; 100% GRATIS &middot; PLAZAS LIMITADAS</span>
+            <span><span class="pulse-dot" aria-hidden="true"></span> SESIÓN EN DIRECTO &middot; 100% GRATIS &middot; PLAZAS LIMITADAS</span>
+            <span><span class="pulse-dot" aria-hidden="true"></span> SESIÓN EN DIRECTO &middot; 100% GRATIS &middot; PLAZAS LIMITADAS</span>
+            <span><span class="pulse-dot" aria-hidden="true"></span> SESIÓN EN DIRECTO &middot; 100% GRATIS &middot; PLAZAS LIMITADAS</span>
+            <span><span class="pulse-dot" aria-hidden="true"></span> SESIÓN EN DIRECTO &middot; 100% GRATIS &middot; PLAZAS LIMITADAS</span>
+            <span><span class="pulse-dot" aria-hidden="true"></span> SESIÓN EN DIRECTO &middot; 100% GRATIS &middot; PLAZAS LIMITADAS</span>
+            <span><span class="pulse-dot" aria-hidden="true"></span> SESIÓN EN DIRECTO &middot; 100% GRATIS &middot; PLAZAS LIMITADAS</span>
+        </div>
+    </div>
+
+    <main class="hero-container" id="reservar">
+        <div class="hero-wrapper">
+
+            <!-- SECTOR 1: STEPPER LATERAL -->
+            <aside class="sector-stepper">
+
+                <!-- Contador: Horas -->
+                <div class="step-item">
+                    <span class="step-number" id="count-hours">30</span>
+                    <svg class="step-icon" viewBox="0 0 24 24">
+                        <path d="M6 2h12M6 22h12M12 12l-6-8V2h12v2l-6 8M12 12l6 8v2H6v-2l6-8z"></path>
+                    </svg>
+                    <span class="step-label">Horas</span>
+                </div>
+
+                <!-- Contador: Minutos -->
+                <div class="step-item">
+                    <span class="step-number" id="count-mins">40</span>
+                    <svg class="step-icon" viewBox="0 0 24 24">
+                        <circle cx="12" cy="13" r="8"></circle>
+                        <line x1="12" y1="9" x2="12" y2="13"></line>
+                        <line x1="10" y1="2" x2="14" y2="2"></line>
+                        <line x1="12" y1="2" x2="12" y2="5"></line>
+                    </svg>
+                    <span class="step-label">Minutos</span>
+                </div>
+
+                <!-- Contador: Segundos -->
+                <div class="step-item">
+                    <span class="step-number" id="count-secs">20</span>
+                    <svg class="step-icon" viewBox="0 0 24 24">
+                        <circle cx="12" cy="12" r="10"></circle>
+                        <polyline points="12 6 12 12 16 14"></polyline>
+                    </svg>
+                    <span class="step-label">Segundos</span>
+                </div>
+
+            </aside>
+
+            <!-- SECTOR 2: IMAGEN PRINCIPAL DE IMPACTO -->
+            <section class="sector-image-container">
+                <h1 class="hero-header-title" data-text="Masterclass de IA">Masterclass de IA</h1>
+                <p class="hero-subtitle">Aprende a Automatizar tu Trabajo y Ahorrar 15 Horas a la Semana.</p>
+
+                <!-- Imagen vinculada (Medidas sugeridas: 1200x800px / 16:9) -->
+                <img src="ia.jpg" alt="Imagen Promocional" class="hero-main-img" id="mainImage">
+            </section>
+
+            <!-- SECTOR 3: FORMULARIO DE CAPTACIÓN DE LEADS -->
+            <section class="sector-lead-card">
+                <div class="card-header">
+                    <h3>Reserva tu Plaza</h3>
+                    <p>Plazas limitadas para esta sesión</p>
+                </div>
+
+                <form class="lead-form" id="leadForm">
+
+                    <div class="form-group">
+                        <label for="fullName">Nombre Completo</label>
+                        <input type="text" id="fullName" placeholder="Ej. Ana Gómez" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Correo Electrónico</label>
+                        <input type="email" id="email" placeholder="tu@email.com" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="phone">Teléfono</label>
+                        <input type="tel" id="phone" placeholder="Ej. +34 600 000 000" required>
+                    </div>
+
+                    <button type="submit" class="submit-btn">RESERVAR MI PLAZA GRATIS</button>
+
+                </form>
+            </section>
+
+        </div>
+    </main>
+
+    <!-- ============================= -->
+    <!-- LOGOS / PRUEBA SOCIAL         -->
+    <!-- ============================= -->
+    <section class="trust-strip">
+        <p class="trust-text">Profesionales de empresas que ya automatizan su día a día</p>
+        <div class="trust-logos" aria-hidden="true">
+            <span>NOVATECH</span>
+            <span>DATAFLOW</span>
+            <span>QUANTUM</span>
+            <span>PIXELUP</span>
+            <span>CORELAB</span>
+        </div>
+    </section>
+
+    <!-- ============================= -->
+    <!-- BENEFICIOS                    -->
+    <!-- ============================= -->
+    <section class="section" id="beneficios">
+        <div class="container">
+            <span class="eyebrow">Lo que vas a lograr</span>
+            <h2 class="section-title">Convierte la IA en tu asistente personal</h2>
+            <p class="section-subtitle">En esta sesión práctica descubrirás flujos reales que puedes aplicar el mismo
+                día para trabajar menos y producir más.</p>
+
+            <div class="cards-grid">
+                <article class="benefit-card">
+                    <div class="benefit-icon">
+                        <svg viewBox="0 0 24 24">
+                            <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon>
+                        </svg>
+                    </div>
+                    <h3>Automatiza tareas repetitivas</h3>
+                    <p>Delega emails, informes y hojas de cálculo a la IA y recupera horas de tu semana.</p>
+                </article>
+                <article class="benefit-card">
+                    <div class="benefit-icon">
+                        <svg viewBox="0 0 24 24">
+                            <path d="M12 20h9"></path>
+                            <path d="M16.5 3.5a2.12 2.12 0 0 1 3 3L7 19l-4 1 1-4 12.5-12.5z"></path>
+                        </svg>
+                    </div>
+                    <h3>Crea contenido en minutos</h3>
+                    <p>Genera textos, imágenes y presentaciones profesionales con prompts que sí funcionan.</p>
+                </article>
+                <article class="benefit-card">
+                    <div class="benefit-icon">
+                        <svg viewBox="0 0 24 24">
+                            <path d="M3 3v18h18"></path>
+                            <path d="M18.7 8l-5.1 5.2-2.8-2.7L7 14.3"></path>
+                        </svg>
+                    </div>
+                    <h3>Toma mejores decisiones</h3>
+                    <p>Analiza datos y resume documentos largos en segundos para actuar con información clara.</p>
+                </article>
+                <article class="benefit-card">
+                    <div class="benefit-icon">
+                        <svg viewBox="0 0 24 24">
+                            <circle cx="12" cy="12" r="10"></circle>
+                            <polyline points="12 6 12 12 16 14"></polyline>
+                        </svg>
+                    </div>
+                    <h3>Ahorra hasta 15 horas</h3>
+                    <p>Diseña un sistema de trabajo asistido por IA y libera tiempo para lo que de verdad importa.</p>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================= -->
+    <!-- AGENDA / QUÉ APRENDERÁS       -->
+    <!-- ============================= -->
+    <section class="section section-alt" id="agenda">
+        <div class="container">
+            <span class="eyebrow">La agenda</span>
+            <h2 class="section-title">Todo lo que veremos en directo</h2>
+            <p class="section-subtitle">90 minutos de contenido 100% práctico, paso a paso y sin tecnicismos
+                innecesarios.</p>
+
+            <ol class="agenda-list">
+                <li class="agenda-item">
+                    <span class="agenda-step">01</span>
+                    <div>
+                        <h3>Los fundamentos que nadie te explica</h3>
+                        <p>Cómo funciona la IA generativa y por qué cambiará tu forma de trabajar para siempre.</p>
+                    </div>
+                </li>
+                <li class="agenda-item">
+                    <span class="agenda-step">02</span>
+                    <div>
+                        <h3>El método de los prompts perfectos</h3>
+                        <p>La estructura exacta para obtener resultados profesionales a la primera.</p>
+                    </div>
+                </li>
+                <li class="agenda-item">
+                    <span class="agenda-step">03</span>
+                    <div>
+                        <h3>Tu primer flujo de automatización</h3>
+                        <p>Conecta herramientas y crea un proceso que trabaje por ti mientras descansas.</p>
+                    </div>
+                </li>
+                <li class="agenda-item">
+                    <span class="agenda-step">04</span>
+                    <div>
+                        <h3>El plan para ahorrar 15 horas</h3>
+                        <p>Un roadmap accionable para aplicar todo lo aprendido desde el día siguiente.</p>
+                    </div>
+                </li>
+            </ol>
+        </div>
+    </section>
+
+    <!-- ============================= -->
+    <!-- INSTRUCTOR                    -->
+    <!-- ============================= -->
+    <section class="section" id="instructor">
+        <div class="container instructor-grid">
+            <div class="instructor-photo">
+                <img src="/instructor.jpg" alt="Retrato del instructor de la masterclass">
+            </div>
+            <div class="instructor-info">
+                <span class="eyebrow">Tu instructor</span>
+                <h2 class="section-title left">Aprende de quien ya lo aplica cada día</h2>
+                <p>Con más de 8 años ayudando a equipos y profesionales a integrar la inteligencia artificial en su
+                    trabajo, en esta masterclass compartirá los flujos exactos que usan las empresas más productivas.</p>
+                <ul class="instructor-list">
+                    <li>+10.000 alumnos formados en automatización con IA</li>
+                    <li>Consultor para startups y empresas de tecnología</li>
+                    <li>Metodología práctica, directa y sin relleno</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================= -->
+    <!-- TESTIMONIOS                   -->
+    <!-- ============================= -->
+    <section class="section section-alt" id="testimonios">
+        <div class="container">
+            <span class="eyebrow">Lo que dicen los asistentes</span>
+            <h2 class="section-title">Resultados reales de personas reales</h2>
+
+            <div class="cards-grid testimonials">
+                <figure class="testimonial-card">
+                    <div class="stars" aria-label="5 de 5 estrellas">★★★★★</div>
+                    <blockquote>Apliqué un solo flujo de los que enseñaron y ya recuperé 6 horas la primera semana. Una
+                        locura.</blockquote>
+                    <figcaption><strong>Laura M.</strong><span>Marketing Manager</span></figcaption>
+                </figure>
+                <figure class="testimonial-card">
+                    <div class="stars" aria-label="5 de 5 estrellas">★★★★★</div>
+                    <blockquote>Pensaba que la IA era complicada. En 90 minutos monté mi primer asistente para responder
+                        correos.</blockquote>
+                    <figcaption><strong>Carlos R.</strong><span>Freelance</span></figcaption>
+                </figure>
+                <figure class="testimonial-card">
+                    <div class="stars" aria-label="5 de 5 estrellas">★★★★★</div>
+                    <blockquote>La mejor inversión de tiempo del año, y encima gratis. Lo recomiendo a todo mi
+                        equipo.</blockquote>
+                    <figcaption><strong>Marta G.</strong><span>Directora de Operaciones</span></figcaption>
+                </figure>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================= -->
+    <!-- FAQ                           -->
+    <!-- ============================= -->
+    <section class="section" id="faq">
+        <div class="container container-narrow">
+            <span class="eyebrow">Dudas frecuentes</span>
+            <h2 class="section-title">Preguntas antes de reservar</h2>
+
+            <div class="faq-list">
+                <details class="faq-item">
+                    <summary>¿La masterclass es realmente gratuita?</summary>
+                    <p>Sí. La sesión completa es 100% gratuita. Solo necesitas reservar tu plaza porque el cupo es
+                        limitado.</p>
+                </details>
+                <details class="faq-item">
+                    <summary>¿Necesito conocimientos previos de IA?</summary>
+                    <p>No. Empezamos desde cero y avanzamos paso a paso. Está pensada tanto para principiantes como para
+                        quienes ya usan alguna herramienta.</p>
+                </details>
+                <details class="faq-item">
+                    <summary>¿Será en directo o grabada?</summary>
+                    <p>Es una sesión en directo para que puedas resolver tus dudas en tiempo real. Si reservas, te
+                        avisamos con antelación.</p>
+                </details>
+                <details class="faq-item">
+                    <summary>¿Qué necesito para participar?</summary>
+                    <p>Solo un ordenador o móvil con conexión a internet y ganas de aprender a trabajar de forma más
+                        inteligente.</p>
+                </details>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================= -->
+    <!-- CTA FINAL                     -->
+    <!-- ============================= -->
+    <section class="final-cta">
+        <div class="container">
+            <h2>Tu tiempo vale demasiado para perderlo en tareas repetitivas</h2>
+            <p>Reserva tu plaza gratuita y empieza a automatizar tu trabajo con inteligencia artificial.</p>
+            <a href="#reservar" class="cta-button">QUIERO RESERVAR MI PLAZA GRATIS</a>
+            <span class="final-note">Plazas limitadas para esta sesión</span>
+        </div>
+    </section>
+
+    <!-- ============================= -->
+    <!-- FOOTER                        -->
+    <!-- ============================= -->
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <span class="footer-brand">MASTERCLASS DE IA</span>
+            <p>&copy; <span id="year"></span> Masterclass de IA. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
